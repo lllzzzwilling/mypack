@@ -1,9 +1,220 @@
 <mxfile host="app.diagrams.net">
   <diagram name="第 1 页" id="1vahwNgs8jsKx1kDRGsd">
-    <mxGraphModel>
+    <mxGraphModel dx="1426" dy="795" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;" value="AW35015BDS TR&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="120" x="490" y="332" as="geometry" />
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-2" parent="1" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=data:image/png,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;" value="" vertex="1">
+          <mxGeometry height="40" width="48.37" x="200" y="242" as="geometry" />
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-3" edge="1" parent="1" source="rbbPVqjCxoyDWZ7a8gga-2" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="rbbPVqjCxoyDWZ7a8gga-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="300" y="402" as="sourcePoint" />
+            <mxPoint x="300" y="262" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-4" edge="1" parent="1" source="rbbPVqjCxoyDWZ7a8gga-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="rbbPVqjCxoyDWZ7a8gga-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="圣邦DCDC&lt;div&gt;SGM6140/&lt;/div&gt;&lt;div&gt;SGM6132&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="309" y="232" as="geometry" />
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-6" edge="1" parent="1" source="rbbPVqjCxoyDWZ7a8gga-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" x="-0.125" as="geometry">
+            <Array as="points">
+              <mxPoint x="690" y="262" />
+              <mxPoint x="690" y="262" />
+            </Array>
+            <mxPoint x="690" y="262" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-7" connectable="0" parent="rbbPVqjCxoyDWZ7a8gga-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="0.7~5V" vertex="1">
+          <mxGeometry relative="1" x="-0.125" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-8" edge="1" parent="1" source="rbbPVqjCxoyDWZ7a8gga-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="rbbPVqjCxoyDWZ7a8gga-1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="圣邦多路LDOSGM38120/&lt;div&gt;SGM38122&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="490" y="232" as="geometry" />
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-10" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="610" y="242" as="sourcePoint" />
+            <mxPoint x="690" y="242" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-11" connectable="0" parent="rbbPVqjCxoyDWZ7a8gga-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="0.7~5V" vertex="1">
+          <mxGeometry relative="1" x="-0.125" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-12" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="610" y="282" as="sourcePoint" />
+            <mxPoint x="690" y="282" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-13" connectable="0" parent="rbbPVqjCxoyDWZ7a8gga-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="0.7~5V" vertex="1">
+          <mxGeometry relative="1" x="-0.125" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-14" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="610" y="362" as="sourcePoint" />
+            <mxPoint x="690" y="362" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-15" connectable="0" parent="rbbPVqjCxoyDWZ7a8gga-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="GPS模组" vertex="1">
+          <mxGeometry relative="1" x="-0.125" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-16" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="610" y="342" as="sourcePoint" />
+            <mxPoint x="690" y="342" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-17" connectable="0" parent="rbbPVqjCxoyDWZ7a8gga-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="WIFI模组" vertex="1">
+          <mxGeometry relative="1" x="-0.125" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-18" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="610" y="382" as="sourcePoint" />
+            <mxPoint x="690" y="382" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-19" connectable="0" parent="rbbPVqjCxoyDWZ7a8gga-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="4G模组" vertex="1">
+          <mxGeometry relative="1" x="-0.125" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-20" edge="1" parent="1" source="rbbPVqjCxoyDWZ7a8gga-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=classicThin;startFill=1;" target="rbbPVqjCxoyDWZ7a8gga-28" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="514.2" y="502" />
+              <mxPoint x="514.2" y="502" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-21" connectable="0" parent="rbbPVqjCxoyDWZ7a8gga-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="SPI" vertex="1">
+          <mxGeometry relative="1" x="-0.0192" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Flash" vertex="1">
+          <mxGeometry height="30" width="60" x="478.37" y="432" as="geometry" />
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-23" edge="1" parent="1" source="rbbPVqjCxoyDWZ7a8gga-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.723;entryY=-0.006;entryDx=0;entryDy=0;entryPerimeter=0;" target="rbbPVqjCxoyDWZ7a8gga-28" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="GPS模组" vertex="1">
+          <mxGeometry height="30" width="60" x="560" y="432" as="geometry" />
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-25" edge="1" parent="1" source="rbbPVqjCxoyDWZ7a8gga-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="rbbPVqjCxoyDWZ7a8gga-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="440" y="529.5" />
+              <mxPoint x="440" y="362" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-26" connectable="0" parent="rbbPVqjCxoyDWZ7a8gga-25" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="EN" vertex="1">
+          <mxGeometry relative="1" x="0.8617" as="geometry">
+            <mxPoint x="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-27" edge="1" parent="1" source="rbbPVqjCxoyDWZ7a8gga-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=-0.032;entryY=0.478;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.99;exitY=0.348;exitDx=0;exitDy=0;exitPerimeter=0;" target="rbbPVqjCxoyDWZ7a8gga-32" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;" value="AC78408LGLA&amp;nbsp;" vertex="1">
+          <mxGeometry height="315.01" width="180" x="460" y="512" as="geometry" />
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-29" edge="1" parent="1" source="rbbPVqjCxoyDWZ7a8gga-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=classicThin;startFill=1;" target="rbbPVqjCxoyDWZ7a8gga-28" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="660" y="542" />
+              <mxPoint x="660" y="542" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="WIFI/蓝牙模组" vertex="1">
+          <mxGeometry height="60" width="120" x="690" y="512" as="geometry" />
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-31" edge="1" parent="1" source="rbbPVqjCxoyDWZ7a8gga-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="rbbPVqjCxoyDWZ7a8gga-33" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;" value="AW13412" vertex="1">
+          <mxGeometry height="60" width="120" x="690" y="592" as="geometry" />
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="4G模组" vertex="1">
+          <mxGeometry height="60" width="120" x="857" y="592" as="geometry" />
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-34" edge="1" parent="1" source="rbbPVqjCxoyDWZ7a8gga-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=-0.06;entryY=0.502;entryDx=0;entryDy=0;entryPerimeter=0;" target="rbbPVqjCxoyDWZ7a8gga-37" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="857" y="702" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-35" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;" value="AW8311" vertex="1">
+          <mxGeometry height="60" width="120" x="690" y="672" as="geometry" />
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-36" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.999;exitY=0.438;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="rbbPVqjCxoyDWZ7a8gga-35" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="635" y="702" as="sourcePoint" />
+            <mxPoint x="700" y="722" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-37" parent="1" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=data:image/png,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;" value="" vertex="1">
+          <mxGeometry height="59" width="60" x="1000" y="673" as="geometry" />
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-38" edge="1" parent="1" source="rbbPVqjCxoyDWZ7a8gga-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="rbbPVqjCxoyDWZ7a8gga-41" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-39" parent="1" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=data:image/png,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;" value="" vertex="1">
+          <mxGeometry height="65.01" width="60" x="1000" y="759.5" as="geometry" />
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-40" edge="1" parent="1" source="rbbPVqjCxoyDWZ7a8gga-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.983;entryY=0.887;entryDx=0;entryDy=0;entryPerimeter=0;" target="rbbPVqjCxoyDWZ7a8gga-28" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-41" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;" value="ES8389" vertex="1">
+          <mxGeometry height="60" width="120" x="690" y="762" as="geometry" />
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-42" edge="1" parent="1" source="rbbPVqjCxoyDWZ7a8gga-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.332;entryY=1.007;entryDx=0;entryDy=0;entryPerimeter=0;" target="rbbPVqjCxoyDWZ7a8gga-28" value="">
+          <mxGeometry relative="1" x="-0.0645" as="geometry">
+            <mxPoint x="530" y="829.8499999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-43" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="景略JL3101&amp;nbsp;&lt;div&gt;（后端）&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="460" y="877" as="geometry" />
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-44" edge="1" parent="1" source="rbbPVqjCxoyDWZ7a8gga-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=classicThin;startFill=1;entryX=-0.056;entryY=0.603;entryDx=0;entryDy=0;entryPerimeter=0;" target="rbbPVqjCxoyDWZ7a8gga-28" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="340" y="702" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-45" connectable="0" parent="rbbPVqjCxoyDWZ7a8gga-44" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="TX/RX" vertex="1">
+          <mxGeometry relative="1" x="0.1806" y="2" as="geometry">
+            <mxPoint x="-6" y="2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-46" edge="1" parent="1" source="rbbPVqjCxoyDWZ7a8gga-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="rbbPVqjCxoyDWZ7a8gga-48" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;" value="CANFD&lt;div&gt;SIT044QT/&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;31*2&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="248.37" y="672" as="geometry" />
+        </mxCell>
+        <mxCell id="rbbPVqjCxoyDWZ7a8gga-48" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="OBD接口" vertex="1">
+          <mxGeometry height="60" width="120" x="248.37" y="812" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
