@@ -212,7 +212,7 @@
         <mxCell id="8xPt6JibrgN52P7zNtp3-58" edge="1" parent="1" source="8xPt6JibrgN52P7zNtp3-55" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="8xPt6JibrgN52P7zNtp3-57" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="8xPt6JibrgN52P7zNtp3-55" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;" value="CANFD&lt;div&gt;SIT044QT/&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;31*2&lt;/span&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="8xPt6JibrgN52P7zNtp3-55" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;" value="CANFD&lt;div&gt;SIT044QT/31*2&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="98.37" y="790" as="geometry" />
         </mxCell>
         <mxCell id="8xPt6JibrgN52P7zNtp3-57" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="OBD接口" vertex="1">
