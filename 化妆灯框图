@@ -1,9 +1,53 @@
 <mxfile host="app.diagrams.net">
   <diagram name="第 1 页" id="MkGfDNZyyYIpxGn8oc1x">
-    <mxGraphModel>
+    <mxGraphModel dx="822" dy="458" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="MnGW8WhS8--NjVp6UAqx-10" edge="1" parent="1" source="MnGW8WhS8--NjVp6UAqx-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="MnGW8WhS8--NjVp6UAqx-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MnGW8WhS8--NjVp6UAqx-1" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="FC4150" vertex="1">
+          <mxGeometry height="170" width="170" x="360" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="MnGW8WhS8--NjVp6UAqx-6" edge="1" parent="1" source="MnGW8WhS8--NjVp6UAqx-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="MnGW8WhS8--NjVp6UAqx-1" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="350" y="542.5" />
+              <mxPoint x="350" y="542.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MnGW8WhS8--NjVp6UAqx-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ADC" vertex="1">
+          <mxGeometry height="45" width="90" x="200" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="MnGW8WhS8--NjVp6UAqx-7" edge="1" parent="1" source="MnGW8WhS8--NjVp6UAqx-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="350" y="612.5" />
+              <mxPoint x="350" y="612.5" />
+            </Array>
+            <mxPoint x="360" y="613" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MnGW8WhS8--NjVp6UAqx-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ADC" vertex="1">
+          <mxGeometry height="45" width="90" x="200" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="MnGW8WhS8--NjVp6UAqx-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="LED灯珠" vertex="1">
+          <mxGeometry height="60" width="120" x="635" y="575" as="geometry" />
+        </mxCell>
+        <mxCell id="MnGW8WhS8--NjVp6UAqx-11" edge="1" parent="1" source="MnGW8WhS8--NjVp6UAqx-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="350" y="682.5" />
+              <mxPoint x="350" y="682.5" />
+            </Array>
+            <mxPoint x="360" y="683" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MnGW8WhS8--NjVp6UAqx-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="磁吸开关" vertex="1">
+          <mxGeometry height="45" width="90" x="200" y="660" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
