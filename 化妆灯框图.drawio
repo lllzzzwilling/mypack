@@ -1,0 +1,672 @@
+<mxfile host="app.diagrams.net" agent="DeepSeek Harness" compressed="false" pages="2">
+  <diagram id="page-1" name="1 系统框图">
+    <mxGraphModel dx="1712" dy="954" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1680" pageHeight="1050" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="header_rule" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D9E2EC;strokeColor=none;strokeWidth=0;arcSize=0;shadow=0;" value="" vertex="1">
+          <mxGeometry height="2" width="1560" x="60" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="p_in" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3F5F8;strokeColor=#B8C2CC;strokeWidth=1.5;arcSize=19.35;shadow=0;" value="" vertex="1">
+          <mxGeometry height="62" width="170" x="60" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="p_prot" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3F5F8;strokeColor=#B8C2CC;strokeWidth=1.5;arcSize=19.35;shadow=0;" value="" vertex="1">
+          <mxGeometry height="62" width="245" x="260" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="p_12v" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF6E5;strokeColor=#D8A657;strokeWidth=1.5;arcSize=19.35;shadow=0;" value="" vertex="1">
+          <mxGeometry height="62" width="150" x="535" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="p_switch" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF6E5;strokeColor=#D8A657;strokeWidth=1.5;arcSize=19.35;shadow=0;" value="" vertex="1">
+          <mxGeometry height="62" width="250" x="715" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="p_12vdrv" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF6E5;strokeColor=#D8A657;strokeWidth=1.5;arcSize=19.35;shadow=0;" value="" vertex="1">
+          <mxGeometry height="62" width="240" x="1005" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="p_buck" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF3FC;strokeColor=#6D9FD0;strokeWidth=1.5;arcSize=20.69;shadow=0;" value="" vertex="1">
+          <mxGeometry height="58" width="150" x="535" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="p_5v" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF3FC;strokeColor=#6D9FD0;strokeWidth=1.5;arcSize=20.69;shadow=0;" value="" vertex="1">
+          <mxGeometry height="58" width="250" x="715" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="in_bright" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F7FAFE;strokeColor=#6D9FD0;strokeWidth=1.5;arcSize=12;shadow=0;" value="" vertex="1">
+          <mxGeometry height="100" width="280" x="60" y="384" as="geometry" />
+        </mxCell>
+        <mxCell id="in_cct" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF6E5;strokeColor=#D8A657;strokeWidth=1.5;arcSize=12;shadow=0;" value="" vertex="1">
+          <mxGeometry height="100" width="280" x="60" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="in_mag" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1FAF4;strokeColor=#3B9B6B;strokeWidth=1.5;arcSize=12;shadow=0;" value="" vertex="1">
+          <mxGeometry height="100" width="280" x="60" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="mcu" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F4F9FE;strokeColor=#2563A6;strokeWidth=2.2;arcSize=4.32;shadow=0;" value="" vertex="1">
+          <mxGeometry height="500" width="370" x="480" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="mcu_adc" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CFE0F0;strokeWidth=1.2;arcSize=9.18;shadow=0;" value="" vertex="1">
+          <mxGeometry height="98" width="160" x="498" y="438" as="geometry" />
+        </mxCell>
+        <mxCell id="mcu_pwm" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CFE0F0;strokeWidth=1.2;arcSize=9.18;shadow=0;" value="" vertex="1">
+          <mxGeometry height="98" width="158" x="674" y="438" as="geometry" />
+        </mxCell>
+        <mxCell id="mcu_gpio" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CFE0F0;strokeWidth=1.2;arcSize=9.18;shadow=0;" value="" vertex="1">
+          <mxGeometry height="98" width="160" x="498" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="mcu_ctrl" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CFE0F0;strokeWidth=1.2;arcSize=9.18;shadow=0;" value="" vertex="1">
+          <mxGeometry height="98" width="158" x="674" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="mcu_algo" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CFE0F0;strokeWidth=1.2;arcSize=11.25;shadow=0;" value="" vertex="1">
+          <mxGeometry height="80" width="334" x="498" y="662" as="geometry" />
+        </mxCell>
+        <mxCell id="mcu_prot" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CFE0F0;strokeWidth=1.2;arcSize=10.71;shadow=0;" value="" vertex="1">
+          <mxGeometry height="84" width="334" x="498" y="756" as="geometry" />
+        </mxCell>
+        <mxCell id="drv1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF3FC;strokeColor=#5C93C4;strokeWidth=1.4;arcSize=10.58;shadow=0;" value="" vertex="1">
+          <mxGeometry height="104" width="200" x="975" y="372" as="geometry" />
+        </mxCell>
+        <mxCell id="strip1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F7FAFD;strokeColor=#8FB1D0;strokeWidth=1.5;arcSize=11.54;shadow=0;" value="" vertex="1">
+          <mxGeometry height="104" width="340" x="1280" y="372" as="geometry" />
+        </mxCell>
+        <mxCell id="drv2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF3FC;strokeColor=#5C93C4;strokeWidth=1.4;arcSize=10.58;shadow=0;" value="" vertex="1">
+          <mxGeometry height="104" width="200" x="975" y="494" as="geometry" />
+        </mxCell>
+        <mxCell id="strip2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F7FAFD;strokeColor=#8FB1D0;strokeWidth=1.5;arcSize=11.54;shadow=0;" value="" vertex="1">
+          <mxGeometry height="104" width="340" x="1280" y="494" as="geometry" />
+        </mxCell>
+        <mxCell id="drv3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF3FC;strokeColor=#5C93C4;strokeWidth=1.4;arcSize=10.58;shadow=0;" value="" vertex="1">
+          <mxGeometry height="104" width="200" x="975" y="616" as="geometry" />
+        </mxCell>
+        <mxCell id="strip3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F7FAFD;strokeColor=#8FB1D0;strokeWidth=1.5;arcSize=11.54;shadow=0;" value="" vertex="1">
+          <mxGeometry height="104" width="340" x="1280" y="616" as="geometry" />
+        </mxCell>
+        <mxCell id="drv4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF3FC;strokeColor=#5C93C4;strokeWidth=1.4;arcSize=10.58;shadow=0;" value="" vertex="1">
+          <mxGeometry height="104" width="200" x="975" y="738" as="geometry" />
+        </mxCell>
+        <mxCell id="strip4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F7FAFD;strokeColor=#8FB1D0;strokeWidth=1.5;arcSize=11.54;shadow=0;" value="" vertex="1">
+          <mxGeometry height="104" width="340" x="1280" y="738" as="geometry" />
+        </mxCell>
+        <mxCell id="footer" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#DDE5EF;strokeWidth=1.3;arcSize=9.09;shadow=0;" value="" vertex="1">
+          <mxGeometry height="132" width="1560" x="60" y="888" as="geometry" />
+        </mxCell>
+        <mxCell id="p_e1" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667788;strokeWidth=2;endArrow=block;endFill=1;endSize=8;startArrow=none;startFill=0;startSize=8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="230" y="155" as="sourcePoint" />
+            <mxPoint x="260" y="155" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p_e2" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667788;strokeWidth=2;endArrow=block;endFill=1;endSize=8;startArrow=none;startFill=0;startSize=8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="505" y="155" as="sourcePoint" />
+            <mxPoint x="535" y="155" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p_e3" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667788;strokeWidth=2;endArrow=block;endFill=1;endSize=8;startArrow=none;startFill=0;startSize=8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="685" y="155" as="sourcePoint" />
+            <mxPoint x="715" y="155" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p_e4" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667788;strokeWidth=2;endArrow=block;endFill=1;endSize=8;startArrow=none;startFill=0;startSize=8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="965" y="155" as="sourcePoint" />
+            <mxPoint x="1005" y="155" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p_e5" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667788;strokeWidth=2;endArrow=block;endFill=1;endSize=8;startArrow=none;startFill=0;startSize=8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="610" y="186" as="sourcePoint" />
+            <mxPoint x="610" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p_e6" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#667788;strokeWidth=2;endArrow=block;endFill=1;endSize=8;startArrow=none;startFill=0;startSize=8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="685" y="249" as="sourcePoint" />
+            <mxPoint x="715" y="249" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_bright" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2563A6;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;startArrow=none;startFill=0;startSize=9;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="434" as="sourcePoint" />
+            <mxPoint x="480" y="434" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_cct" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#B86B00;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;startArrow=none;startFill=0;startSize=9;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="575" as="sourcePoint" />
+            <mxPoint x="480" y="575" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_mag" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1F7A4D;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;startArrow=none;startFill=0;startSize=9;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="740" as="sourcePoint" />
+            <mxPoint x="480" y="740" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_out1" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2563A6;strokeWidth=2.2;endArrow=block;endFill=1;endSize=8;startArrow=none;startFill=0;startSize=8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1175" y="424" as="sourcePoint" />
+            <mxPoint x="1280" y="424" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_out2" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2563A6;strokeWidth=2.2;endArrow=block;endFill=1;endSize=8;startArrow=none;startFill=0;startSize=8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1175" y="546" as="sourcePoint" />
+            <mxPoint x="1280" y="546" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_out3" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2563A6;strokeWidth=2.2;endArrow=block;endFill=1;endSize=8;startArrow=none;startFill=0;startSize=8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1175" y="668" as="sourcePoint" />
+            <mxPoint x="1280" y="668" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_out4" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2563A6;strokeWidth=2.2;endArrow=block;endFill=1;endSize=8;startArrow=none;startFill=0;startSize=8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1175" y="790" as="sourcePoint" />
+            <mxPoint x="1280" y="790" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pwm_feed" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2E8B57;strokeWidth=2.2;endArrow=none;endFill=0;endSize=9;startArrow=none;startFill=0;startSize=9;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="850" y="610" as="sourcePoint" />
+            <mxPoint x="890" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pwm_trunk" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2E8B57;strokeWidth=2.2;endArrow=none;endFill=0;endSize=9;startArrow=none;startFill=0;startSize=9;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="890" y="424" as="sourcePoint" />
+            <mxPoint x="890" y="790" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pwm_branch1" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2E8B57;strokeWidth=2.2;endArrow=block;endFill=1;endSize=8;startArrow=none;startFill=0;startSize=8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="890" y="424" as="sourcePoint" />
+            <mxPoint x="975" y="424" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pwm_branch2" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2E8B57;strokeWidth=2.2;endArrow=block;endFill=1;endSize=8;startArrow=none;startFill=0;startSize=8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="890" y="546" as="sourcePoint" />
+            <mxPoint x="975" y="546" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pwm_branch3" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2E8B57;strokeWidth=2.2;endArrow=block;endFill=1;endSize=8;startArrow=none;startFill=0;startSize=8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="890" y="668" as="sourcePoint" />
+            <mxPoint x="975" y="668" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pwm_branch4" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2E8B57;strokeWidth=2.2;endArrow=block;endFill=1;endSize=8;startArrow=none;startFill=0;startSize=8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="890" y="790" as="sourcePoint" />
+            <mxPoint x="975" y="790" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fault_trunk" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#D97706;strokeWidth=1.8;endArrow=none;endFill=0;endSize=9;startArrow=none;startFill=0;startSize=9;dashed=1;dashPattern=5 3;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="930" y="454" as="sourcePoint" />
+            <mxPoint x="930" y="846" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fault_1" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#D97706;strokeWidth=1.8;endArrow=none;endFill=0;endSize=9;startArrow=none;startFill=0;startSize=9;dashed=1;dashPattern=5 3;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="975" y="454" as="sourcePoint" />
+            <mxPoint x="930" y="454" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fault_2" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#D97706;strokeWidth=1.8;endArrow=none;endFill=0;endSize=9;startArrow=none;startFill=0;startSize=9;dashed=1;dashPattern=5 3;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="975" y="576" as="sourcePoint" />
+            <mxPoint x="930" y="576" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fault_3" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#D97706;strokeWidth=1.8;endArrow=none;endFill=0;endSize=9;startArrow=none;startFill=0;startSize=9;dashed=1;dashPattern=5 3;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="975" y="698" as="sourcePoint" />
+            <mxPoint x="930" y="698" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fault_4" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#D97706;strokeWidth=1.8;endArrow=none;endFill=0;endSize=9;startArrow=none;startFill=0;startSize=9;dashed=1;dashPattern=5 3;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="975" y="820" as="sourcePoint" />
+            <mxPoint x="930" y="820" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fault_return" edge="1" parent="1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#D97706;strokeWidth=1.8;endArrow=block;endFill=1;endSize=8;startArrow=none;startFill=0;startSize=8;dashed=1;dashPattern=5 3;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="930" y="846" as="sourcePoint" />
+            <mxPoint x="850" y="846" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="strip1_led1" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFB74D;strokeColor=#78909C;strokeWidth=1;gradientColor=#90CAF9;gradientDirection=east;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="1340" y="407" as="geometry" />
+        </mxCell>
+        <mxCell id="strip1_led2" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFB74D;strokeColor=#78909C;strokeWidth=1;gradientColor=#90CAF9;gradientDirection=east;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="1369" y="407" as="geometry" />
+        </mxCell>
+        <mxCell id="strip1_led3" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFB74D;strokeColor=#78909C;strokeWidth=1;gradientColor=#90CAF9;gradientDirection=east;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="1398" y="407" as="geometry" />
+        </mxCell>
+        <mxCell id="strip1_led4" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFB74D;strokeColor=#78909C;strokeWidth=1;gradientColor=#90CAF9;gradientDirection=east;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="1427" y="407" as="geometry" />
+        </mxCell>
+        <mxCell id="strip1_led5" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFB74D;strokeColor=#78909C;strokeWidth=1;gradientColor=#90CAF9;gradientDirection=east;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="1456" y="407" as="geometry" />
+        </mxCell>
+        <mxCell id="strip1_led6" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFB74D;strokeColor=#78909C;strokeWidth=1;gradientColor=#90CAF9;gradientDirection=east;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="1485" y="407" as="geometry" />
+        </mxCell>
+        <mxCell id="strip1_led7" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFB74D;strokeColor=#78909C;strokeWidth=1;gradientColor=#90CAF9;gradientDirection=east;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="1514" y="407" as="geometry" />
+        </mxCell>
+        <mxCell id="strip1_led8" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFB74D;strokeColor=#78909C;strokeWidth=1;gradientColor=#90CAF9;gradientDirection=east;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="1543" y="407" as="geometry" />
+        </mxCell>
+        <mxCell id="strip2_led1" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFB74D;strokeColor=#78909C;strokeWidth=1;gradientColor=#90CAF9;gradientDirection=east;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="1340" y="529" as="geometry" />
+        </mxCell>
+        <mxCell id="strip2_led2" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFB74D;strokeColor=#78909C;strokeWidth=1;gradientColor=#90CAF9;gradientDirection=east;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="1369" y="529" as="geometry" />
+        </mxCell>
+        <mxCell id="strip2_led3" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFB74D;strokeColor=#78909C;strokeWidth=1;gradientColor=#90CAF9;gradientDirection=east;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="1398" y="529" as="geometry" />
+        </mxCell>
+        <mxCell id="strip2_led4" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFB74D;strokeColor=#78909C;strokeWidth=1;gradientColor=#90CAF9;gradientDirection=east;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="1427" y="529" as="geometry" />
+        </mxCell>
+        <mxCell id="strip2_led5" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFB74D;strokeColor=#78909C;strokeWidth=1;gradientColor=#90CAF9;gradientDirection=east;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="1456" y="529" as="geometry" />
+        </mxCell>
+        <mxCell id="strip2_led6" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFB74D;strokeColor=#78909C;strokeWidth=1;gradientColor=#90CAF9;gradientDirection=east;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="1485" y="529" as="geometry" />
+        </mxCell>
+        <mxCell id="strip2_led7" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFB74D;strokeColor=#78909C;strokeWidth=1;gradientColor=#90CAF9;gradientDirection=east;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="1514" y="529" as="geometry" />
+        </mxCell>
+        <mxCell id="strip2_led8" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFB74D;strokeColor=#78909C;strokeWidth=1;gradientColor=#90CAF9;gradientDirection=east;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="1543" y="529" as="geometry" />
+        </mxCell>
+        <mxCell id="strip3_led1" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFB74D;strokeColor=#78909C;strokeWidth=1;gradientColor=#90CAF9;gradientDirection=east;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="1340" y="651" as="geometry" />
+        </mxCell>
+        <mxCell id="strip3_led2" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFB74D;strokeColor=#78909C;strokeWidth=1;gradientColor=#90CAF9;gradientDirection=east;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="1369" y="651" as="geometry" />
+        </mxCell>
+        <mxCell id="strip3_led3" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFB74D;strokeColor=#78909C;strokeWidth=1;gradientColor=#90CAF9;gradientDirection=east;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="1398" y="651" as="geometry" />
+        </mxCell>
+        <mxCell id="strip3_led4" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFB74D;strokeColor=#78909C;strokeWidth=1;gradientColor=#90CAF9;gradientDirection=east;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="1427" y="651" as="geometry" />
+        </mxCell>
+        <mxCell id="strip3_led5" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFB74D;strokeColor=#78909C;strokeWidth=1;gradientColor=#90CAF9;gradientDirection=east;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="1456" y="651" as="geometry" />
+        </mxCell>
+        <mxCell id="strip3_led6" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFB74D;strokeColor=#78909C;strokeWidth=1;gradientColor=#90CAF9;gradientDirection=east;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="1485" y="651" as="geometry" />
+        </mxCell>
+        <mxCell id="strip3_led7" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFB74D;strokeColor=#78909C;strokeWidth=1;gradientColor=#90CAF9;gradientDirection=east;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="1514" y="651" as="geometry" />
+        </mxCell>
+        <mxCell id="strip3_led8" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFB74D;strokeColor=#78909C;strokeWidth=1;gradientColor=#90CAF9;gradientDirection=east;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="1543" y="651" as="geometry" />
+        </mxCell>
+        <mxCell id="strip4_led1" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFB74D;strokeColor=#78909C;strokeWidth=1;gradientColor=#90CAF9;gradientDirection=east;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="1340" y="773" as="geometry" />
+        </mxCell>
+        <mxCell id="strip4_led2" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFB74D;strokeColor=#78909C;strokeWidth=1;gradientColor=#90CAF9;gradientDirection=east;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="1369" y="773" as="geometry" />
+        </mxCell>
+        <mxCell id="strip4_led3" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFB74D;strokeColor=#78909C;strokeWidth=1;gradientColor=#90CAF9;gradientDirection=east;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="1398" y="773" as="geometry" />
+        </mxCell>
+        <mxCell id="strip4_led4" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFB74D;strokeColor=#78909C;strokeWidth=1;gradientColor=#90CAF9;gradientDirection=east;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="1427" y="773" as="geometry" />
+        </mxCell>
+        <mxCell id="strip4_led5" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFB74D;strokeColor=#78909C;strokeWidth=1;gradientColor=#90CAF9;gradientDirection=east;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="1456" y="773" as="geometry" />
+        </mxCell>
+        <mxCell id="strip4_led6" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFB74D;strokeColor=#78909C;strokeWidth=1;gradientColor=#90CAF9;gradientDirection=east;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="1485" y="773" as="geometry" />
+        </mxCell>
+        <mxCell id="strip4_led7" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFB74D;strokeColor=#78909C;strokeWidth=1;gradientColor=#90CAF9;gradientDirection=east;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="1514" y="773" as="geometry" />
+        </mxCell>
+        <mxCell id="strip4_led8" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFB74D;strokeColor=#78909C;strokeWidth=1;gradientColor=#90CAF9;gradientDirection=east;" value="" vertex="1">
+          <mxGeometry height="17" width="17" x="1543" y="773" as="geometry" />
+        </mxCell>
+        <mxCell id="pwm_dot" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#2E8B57;strokeColor=none;strokeWidth=0;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="6" width="6" x="887" y="607" as="geometry" />
+        </mxCell>
+        <mxCell id="page_title" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=28;fontColor=#16324F;fontStyle=1;spacing=2;" value="车载化妆灯系统框图" vertex="1">
+          <mxGeometry height="42" width="1260" x="60" y="24" as="geometry" />
+        </mxCell>
+        <mxCell id="page_subtitle" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=12.5;fontColor=#5B6770;fontStyle=0;spacing=2;" value="FC4150F1MBS1P144T1B 主控 · 4 条灯条 × 8 颗双色温灯珠（WW+CW） · 0–5V 模拟亮度 · 晴天/多云/阴天三档色温 · 磁吸开关" vertex="1">
+          <mxGeometry height="28" width="1560" x="60" y="71" as="geometry" />
+        </mxCell>
+        <mxCell id="page_badge" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=right;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#7A8796;fontStyle=0;spacing=2;" value="V1.0 · 方案草案" vertex="1">
+          <mxGeometry height="24" width="230" x="1390" y="31" as="geometry" />
+        </mxCell>
+        <mxCell id="p_in_title" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13.5;fontColor=#1F2937;fontStyle=1;spacing=2;" value="12V 车载电源" vertex="1">
+          <mxGeometry height="19" width="150" x="70" y="129" as="geometry" />
+        </mxCell>
+        <mxCell id="p_in_body" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#5B6770;fontStyle=0;spacing=2;" value="KL30 / KL15" vertex="1">
+          <mxGeometry height="36" width="150" x="70" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="p_prot_title" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13.5;fontColor=#1F2937;fontStyle=1;spacing=2;" value="输入保护 / EMC" vertex="1">
+          <mxGeometry height="19" width="225" x="270" y="129" as="geometry" />
+        </mxCell>
+        <mxCell id="p_prot_body" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#5B6770;fontStyle=0;spacing=2;" value="防反接 · TVS · 浪涌 · 滤波" vertex="1">
+          <mxGeometry height="36" width="225" x="270" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="p_12v_title" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13.5;fontColor=#1F2937;fontStyle=1;spacing=2;" value="12V_LED" vertex="1">
+          <mxGeometry height="19" width="130" x="545" y="129" as="geometry" />
+        </mxCell>
+        <mxCell id="p_12v_body" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#5B6770;fontStyle=0;spacing=2;" value="LED 驱动电源轨" vertex="1">
+          <mxGeometry height="36" width="130" x="545" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="p_switch_title" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13.5;fontColor=#1F2937;fontStyle=1;spacing=2;" value="LED 总开关" vertex="1">
+          <mxGeometry height="19" width="230" x="725" y="129" as="geometry" />
+        </mxCell>
+        <mxCell id="p_switch_body" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#5B6770;fontStyle=0;spacing=2;" value="高边 MOSFET（由 MCU EN 控制）" vertex="1">
+          <mxGeometry height="36" width="230" x="725" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="p_12vdrv_title" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13.5;fontColor=#1F2937;fontStyle=1;spacing=2;" value="12V_DRV" vertex="1">
+          <mxGeometry height="19" width="220" x="1015" y="129" as="geometry" />
+        </mxCell>
+        <mxCell id="p_12vdrv_body" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#5B6770;fontStyle=0;spacing=2;" value="→ 4× 双通道 LED 驱动" vertex="1">
+          <mxGeometry height="36" width="220" x="1015" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="p_buck_title" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13.5;fontColor=#1F2937;fontStyle=1;spacing=2;" value="Buck 5V" vertex="1">
+          <mxGeometry height="18" width="130" x="545" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="p_buck_body" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#5B6770;fontStyle=0;spacing=2;" value="逻辑 / 霍尔供电" vertex="1">
+          <mxGeometry height="33" width="130" x="545" y="241" as="geometry" />
+        </mxCell>
+        <mxCell id="p_5v_title" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13.5;fontColor=#1F2937;fontStyle=1;spacing=2;" value="5V" vertex="1">
+          <mxGeometry height="18" width="230" x="725" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="p_5v_body" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#5B6770;fontStyle=0;spacing=2;" value="→ MCU / 霍尔 / 接口" vertex="1">
+          <mxGeometry height="33" width="230" x="725" y="241" as="geometry" />
+        </mxCell>
+        <mxCell id="in_bright_title" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=14.5;fontColor=#1F2937;fontStyle=1;spacing=2;" value="亮度电压输入" vertex="1">
+          <mxGeometry height="24" width="260" x="70" y="389" as="geometry" />
+        </mxCell>
+        <mxCell id="in_bright_body" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=11.2;fontColor=#5B6770;fontStyle=0;spacing=2;" value="0–5V 模拟量&lt;br&gt;（前端：分压 + RC + ESD）" vertex="1">
+          <mxGeometry height="63" width="260" x="70" y="415" as="geometry" />
+        </mxCell>
+        <mxCell id="in_cct_title" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=14.5;fontColor=#1F2937;fontStyle=1;spacing=2;" value="色温模式选择" vertex="1">
+          <mxGeometry height="24" width="260" x="70" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="in_cct_body" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=11.2;fontColor=#5B6770;fontStyle=0;spacing=2;" value="晴天 / 多云 / 阴天 三档&lt;br&gt;（3 档开关或单键循环）" vertex="1">
+          <mxGeometry height="63" width="260" x="70" y="556" as="geometry" />
+        </mxCell>
+        <mxCell id="in_mag_title" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=14.5;fontColor=#1F2937;fontStyle=1;spacing=2;" value="磁吸开关" vertex="1">
+          <mxGeometry height="24" width="260" x="70" y="695" as="geometry" />
+        </mxCell>
+        <mxCell id="in_mag_body" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=11.2;fontColor=#5B6770;fontStyle=0;spacing=2;" value="霍尔 / 干簧（闭合 = 0）&lt;br&gt;断开点亮 · 闭合熄灭" vertex="1">
+          <mxGeometry height="63" width="260" x="70" y="721" as="geometry" />
+        </mxCell>
+        <mxCell id="l_bright" parent="1" style="rounded=1;arcSize=22.73;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=10.2;fontColor=#2563A6;fontStyle=1;spacing=2;" value="AI → ADC12" vertex="1">
+          <mxGeometry height="22" width="95" x="351" y="401" as="geometry" />
+        </mxCell>
+        <mxCell id="l_cct" parent="1" style="rounded=1;arcSize=22.73;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=10.2;fontColor=#B86B00;fontStyle=1;spacing=2;" value="GPIO ×2" vertex="1">
+          <mxGeometry height="22" width="73.7" x="363" y="542" as="geometry" />
+        </mxCell>
+        <mxCell id="l_mag" parent="1" style="rounded=1;arcSize=22.73;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=10.2;fontColor=#1F7A4D;fontStyle=1;spacing=2;" value="EXTI / WKUP" vertex="1">
+          <mxGeometry height="22" width="102.1" x="349" y="707" as="geometry" />
+        </mxCell>
+        <mxCell id="mcu_title" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=17.2;fontColor=#16324F;fontStyle=1;spacing=2;" value="FC4150F1MBS1P144T1B" vertex="1">
+          <mxGeometry height="27" width="346" x="492" y="366" as="geometry" />
+        </mxCell>
+        <mxCell id="mcu_sub" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=9.6;fontColor=#496885;fontStyle=0;spacing=2;" value="Cortex-M4F 150MHz · 1MB Flash · 128KB RAM · 5V · AEC-Q100 G1" vertex="1">
+          <mxGeometry height="23" width="354" x="488" y="393" as="geometry" />
+        </mxCell>
+        <mxCell id="mcu_adc_title" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=12.5;fontColor=#1F2937;fontStyle=1;spacing=2;" value="ADC12" vertex="1">
+          <mxGeometry height="19" width="144" x="506" y="443" as="geometry" />
+        </mxCell>
+        <mxCell id="mcu_adc_body" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=10.5;fontColor=#5B6770;fontStyle=0;spacing=2;" value="亮度 0–5V 采样&lt;br&gt;（可选：电流 / 温度）" vertex="1">
+          <mxGeometry height="71" width="144" x="506" y="461" as="geometry" />
+        </mxCell>
+        <mxCell id="mcu_pwm_title" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=12.5;fontColor=#1F2937;fontStyle=1;spacing=2;" value="FTU / PWM" vertex="1">
+          <mxGeometry height="19" width="142" x="682" y="443" as="geometry" />
+        </mxCell>
+        <mxCell id="mcu_pwm_body" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=10.5;fontColor=#5B6770;fontStyle=0;spacing=2;" value="8 路 PWM 输出&lt;br&gt;→ 4× 双通道驱动" vertex="1">
+          <mxGeometry height="71" width="142" x="682" y="461" as="geometry" />
+        </mxCell>
+        <mxCell id="mcu_gpio_title" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=12.5;fontColor=#1F2937;fontStyle=1;spacing=2;" value="GPIO / EXTI" vertex="1">
+          <mxGeometry height="19" width="144" x="506" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="mcu_gpio_body" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=10.5;fontColor=#5B6770;fontStyle=0;spacing=2;" value="磁吸状态 · 色温档位&lt;br&gt;驱动 EN / nFAULT" vertex="1">
+          <mxGeometry height="71" width="144" x="506" y="573" as="geometry" />
+        </mxCell>
+        <mxCell id="mcu_ctrl_title" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=12.5;fontColor=#1F2937;fontStyle=1;spacing=2;" value="控制状态机" vertex="1">
+          <mxGeometry height="19" width="142" x="682" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="mcu_ctrl_body" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=10.5;fontColor=#5B6770;fontStyle=0;spacing=2;" value="默认点亮 / 调光&lt;br&gt;色温混光 / 关断" vertex="1">
+          <mxGeometry height="71" width="142" x="682" y="573" as="geometry" />
+        </mxCell>
+        <mxCell id="mcu_algo_title" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=12.5;fontColor=#1F2937;fontStyle=1;spacing=2;" value="算法与参数（NVM）" vertex="1">
+          <mxGeometry height="20" width="316" x="507" y="667" as="geometry" />
+        </mxCell>
+        <mxCell id="mcu_algo_body" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=10.8;fontColor=#5B6770;fontStyle=0;spacing=2;" value="亮度感知标定(γ) · 色温混光表&lt;br&gt;软启动 · 去抖 · 看门狗" vertex="1">
+          <mxGeometry height="51" width="316" x="507" y="687" as="geometry" />
+        </mxCell>
+        <mxCell id="mcu_prot_title" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=12.5;fontColor=#1F2937;fontStyle=1;spacing=2;" value="保护 / 诊断" vertex="1">
+          <mxGeometry height="20" width="316" x="507" y="761" as="geometry" />
+        </mxCell>
+        <mxCell id="mcu_prot_body" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=10.8;fontColor=#5B6770;fontStyle=0;spacing=2;" value="欠压 / 过压 / 过温&lt;br&gt;LED 开路 / 短路 · WDG" vertex="1">
+          <mxGeometry height="55" width="316" x="507" y="781" as="geometry" />
+        </mxCell>
+        <mxCell id="drv1_title" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13.3;fontColor=#1F2937;fontStyle=1;spacing=2;" value="双通道恒流驱动 1" vertex="1">
+          <mxGeometry height="21" width="184" x="983" y="377" as="geometry" />
+        </mxCell>
+        <mxCell id="drv1_body" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=10.4;fontColor=#5B6770;fontStyle=0;spacing=2;" value="WW 暖白 / CW 冷白&lt;br&gt;PWM/模拟调光 · 12V · EN&lt;br&gt;nFAULT 故障反馈" vertex="1">
+          <mxGeometry height="72" width="184" x="983" y="399" as="geometry" />
+        </mxCell>
+        <mxCell id="strip1_title" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13.4;fontColor=#1F2937;fontStyle=1;spacing=2;" value="灯条 1 · 8 颗双色温 LED" vertex="1">
+          <mxGeometry height="22" width="320" x="1290" y="377" as="geometry" />
+        </mxCell>
+        <mxCell id="strip1_note" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=10.8;fontColor=#5B6770;fontStyle=0;spacing=2;" value="双色温灯珠（WW + CW 双通道）" vertex="1">
+          <mxGeometry height="37" width="320" x="1290" y="433" as="geometry" />
+        </mxCell>
+        <mxCell id="l_out1" parent="1" style="rounded=1;arcSize=25;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=9.8;fontColor=#5B6770;fontStyle=0;spacing=2;" value="WW/CW" vertex="1">
+          <mxGeometry height="20" width="94" x="1179" y="396" as="geometry" />
+        </mxCell>
+        <mxCell id="drv2_title" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13.3;fontColor=#1F2937;fontStyle=1;spacing=2;" value="双通道恒流驱动 2" vertex="1">
+          <mxGeometry height="21" width="184" x="983" y="499" as="geometry" />
+        </mxCell>
+        <mxCell id="drv2_body" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=10.4;fontColor=#5B6770;fontStyle=0;spacing=2;" value="WW 暖白 / CW 冷白&lt;br&gt;PWM/模拟调光 · 12V · EN&lt;br&gt;nFAULT 故障反馈" vertex="1">
+          <mxGeometry height="72" width="184" x="983" y="521" as="geometry" />
+        </mxCell>
+        <mxCell id="strip2_title" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13.4;fontColor=#1F2937;fontStyle=1;spacing=2;" value="灯条 2 · 8 颗双色温 LED" vertex="1">
+          <mxGeometry height="22" width="320" x="1290" y="499" as="geometry" />
+        </mxCell>
+        <mxCell id="strip2_note" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=10.8;fontColor=#5B6770;fontStyle=0;spacing=2;" value="双色温灯珠（WW + CW 双通道）" vertex="1">
+          <mxGeometry height="37" width="320" x="1290" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="l_out2" parent="1" style="rounded=1;arcSize=25;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=9.8;fontColor=#5B6770;fontStyle=0;spacing=2;" value="WW/CW" vertex="1">
+          <mxGeometry height="20" width="94" x="1179" y="518" as="geometry" />
+        </mxCell>
+        <mxCell id="drv3_title" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13.3;fontColor=#1F2937;fontStyle=1;spacing=2;" value="双通道恒流驱动 3" vertex="1">
+          <mxGeometry height="21" width="184" x="983" y="621" as="geometry" />
+        </mxCell>
+        <mxCell id="drv3_body" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=10.4;fontColor=#5B6770;fontStyle=0;spacing=2;" value="WW 暖白 / CW 冷白&lt;br&gt;PWM/模拟调光 · 12V · EN&lt;br&gt;nFAULT 故障反馈" vertex="1">
+          <mxGeometry height="72" width="184" x="983" y="643" as="geometry" />
+        </mxCell>
+        <mxCell id="strip3_title" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13.4;fontColor=#1F2937;fontStyle=1;spacing=2;" value="灯条 3 · 8 颗双色温 LED" vertex="1">
+          <mxGeometry height="22" width="320" x="1290" y="621" as="geometry" />
+        </mxCell>
+        <mxCell id="strip3_note" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=10.8;fontColor=#5B6770;fontStyle=0;spacing=2;" value="双色温灯珠（WW + CW 双通道）" vertex="1">
+          <mxGeometry height="37" width="320" x="1290" y="677" as="geometry" />
+        </mxCell>
+        <mxCell id="l_out3" parent="1" style="rounded=1;arcSize=25;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=9.8;fontColor=#5B6770;fontStyle=0;spacing=2;" value="WW/CW" vertex="1">
+          <mxGeometry height="20" width="94" x="1179" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="drv4_title" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13.3;fontColor=#1F2937;fontStyle=1;spacing=2;" value="双通道恒流驱动 4" vertex="1">
+          <mxGeometry height="21" width="184" x="983" y="743" as="geometry" />
+        </mxCell>
+        <mxCell id="drv4_body" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=10.4;fontColor=#5B6770;fontStyle=0;spacing=2;" value="WW 暖白 / CW 冷白&lt;br&gt;PWM/模拟调光 · 12V · EN&lt;br&gt;nFAULT 故障反馈" vertex="1">
+          <mxGeometry height="72" width="184" x="983" y="765" as="geometry" />
+        </mxCell>
+        <mxCell id="strip4_title" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13.4;fontColor=#1F2937;fontStyle=1;spacing=2;" value="灯条 4 · 8 颗双色温 LED" vertex="1">
+          <mxGeometry height="22" width="320" x="1290" y="743" as="geometry" />
+        </mxCell>
+        <mxCell id="strip4_note" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=10.8;fontColor=#5B6770;fontStyle=0;spacing=2;" value="双色温灯珠（WW + CW 双通道）" vertex="1">
+          <mxGeometry height="37" width="320" x="1290" y="799" as="geometry" />
+        </mxCell>
+        <mxCell id="l_out4" parent="1" style="rounded=1;arcSize=25;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=9.8;fontColor=#5B6770;fontStyle=0;spacing=2;" value="WW/CW" vertex="1">
+          <mxGeometry height="20" width="94" x="1179" y="762" as="geometry" />
+        </mxCell>
+        <mxCell id="l_pwm" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=9.4;fontColor=#2E8B57;fontStyle=1;spacing=2;" value="8×PWM" vertex="1">
+          <mxGeometry height="21" width="58" x="848" y="615" as="geometry" />
+        </mxCell>
+        <mxCell id="l_fault" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=9.5;fontColor=#D97706;fontStyle=1;spacing=2;" value="nFAULT×4" vertex="1">
+          <mxGeometry height="20" width="74" x="850" y="819" as="geometry" />
+        </mxCell>
+        <mxCell id="footer_title" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13.5;fontColor=#16324F;fontStyle=1;spacing=2;" value="设计说明 / 关键假设" vertex="1">
+          <mxGeometry height="24" width="900" x="78" y="895" as="geometry" />
+        </mxCell>
+        <mxCell id="footer_body" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontFamily=Microsoft YaHei;fontSize=11.7;fontColor=#39495B;fontStyle=0;spacing=2;" value="• 磁吸闭合 → 全部灯条 OFF（PWM=0、驱动 EN=0；高边开关可做硬件兜底）；磁吸断开 → 唤醒并默认点亮。&lt;br&gt;• 进入用户控制后，亮度或色温输入变化只更新输出并保持点亮；磁吸再次闭合才熄灭（详见“控制逻辑”页）。&lt;br&gt;• 色温档示例：晴天 5000K / 多云 4000K（默认） / 阴天 3000K；WW:CW 混光比与默认亮度按灯珠实测标定。&lt;br&gt;• 假设：亮度输入 0–5V 模拟量；灯珠为 WW+CW 双色温二合一封装；4 条灯条同亮度/同色温，按条独立驱动便于校准与诊断。" vertex="1">
+          <mxGeometry height="90" width="1524" x="78" y="923" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="page-2" name="2 磁吸控制逻辑">
+    <mxGraphModel dx="1680" dy="940" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1680" pageHeight="940" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="header_rule" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D9E2EC;strokeColor=none;strokeWidth=0;arcSize=0;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="60" y="106" width="1560" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="s0" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F2F4F7;strokeColor=#8A97A6;strokeWidth=1.5;arcSize=8;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="310" width="270" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="s1" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF4FF;strokeColor=#3D82C4;strokeWidth=1.5;arcSize=7.5;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="450" y="250" width="320" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECF8F1;strokeColor=#3B9B6B;strokeWidth=1.5;arcSize=7.5;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="920" y="250" width="350" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="priority" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#C9D4E2;strokeWidth=1.5;arcSize=6.86;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="1310" y="235" width="310" height="175" as="geometry" />
+        </mxCell>
+        <mxCell id="rules_panel" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#DDE5EF;strokeWidth=1.3;arcSize=5.33;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="675" width="1550" height="225" as="geometry" />
+        </mxCell>
+        <mxCell id="s0_s1" value="" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2F5D8A;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;startArrow=none;startFill=0;startSize=9;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="385" as="sourcePoint" />
+            <mxPoint x="450" y="330" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="400" y="385" />
+              <mxPoint x="400" y="330" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s1_s2" value="" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2F5D8A;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;startArrow=none;startFill=0;startSize=9;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="770" y="330" as="sourcePoint" />
+            <mxPoint x="920" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s1_loop" value="" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2F5D8A;strokeWidth=2;endArrow=block;endFill=1;endSize=8;startArrow=none;startFill=0;startSize=8;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="250" as="sourcePoint" />
+            <mxPoint x="670" y="250" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="560" y="192" />
+              <mxPoint x="670" y="192" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s2_loop" value="" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2F5D8A;strokeWidth=2;endArrow=block;endFill=1;endSize=8;startArrow=none;startFill=0;startSize=8;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1045" y="250" as="sourcePoint" />
+            <mxPoint x="1185" y="250" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1045" y="198" />
+              <mxPoint x="1185" y="198" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s1_down" value="" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#B03A2E;strokeWidth=2;endArrow=none;endFill=0;endSize=9;startArrow=none;startFill=0;startSize=9;dashed=1;dashPattern=5 3;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="610" y="410" as="sourcePoint" />
+            <mxPoint x="610" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s2_down" value="" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#B03A2E;strokeWidth=2;endArrow=none;endFill=0;endSize=9;startArrow=none;startFill=0;startSize=9;dashed=1;dashPattern=5 3;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1095" y="410" as="sourcePoint" />
+            <mxPoint x="1095" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="close_bus" value="" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#B03A2E;strokeWidth=2.2;endArrow=block;endFill=1;endSize=9;startArrow=none;startFill=0;startSize=9;dashed=1;dashPattern=5 3;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1095" y="600" as="sourcePoint" />
+            <mxPoint x="205" y="460" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="205" y="600" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="close_dot" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#B03A2E;strokeColor=none;strokeWidth=0;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="606.5" y="596.5" width="7" height="7" as="geometry" />
+        </mxCell>
+        <mxCell id="page_title" value="磁吸开关与亮度/色温控制逻辑" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=28;fontColor=#16324F;fontStyle=1;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="60" y="24" width="1260" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="page_subtitle" value="FC4150F1MBS1P144T1B 主控 · 磁吸断开默认点亮；亮度/色温输入后保持点亮；磁吸重新闭合才熄灭" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=12.5;fontColor=#5B6770;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="60" y="71" width="1560" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="page_badge" value="V1.0 · 方案草案" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=right;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#7A8796;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="1390" y="31" width="230" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="s0_title" value="S0 · 熄灭 / 休眠" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=15.5;fontColor=#344354;fontStyle=1;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="80" y="315" width="250" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="s0_body" value="磁吸闭合&lt;br&gt;LED OFF · 驱动 EN=0&lt;br&gt;等待磁吸断开（WKUP）" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=11.2;fontColor=#4D5A68;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="80" y="346" width="250" height="106" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_title" value="S1 · 默认点亮" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=15.5;fontColor=#174A7A;fontStyle=1;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="460" y="255" width="300" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_body" value="磁吸断开后的初始状态&lt;br&gt;4 条灯条全部点亮&lt;br&gt;默认：多云 4000K + 50% 亮度&lt;br&gt;（参数可标定）" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#5B6770;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="460" y="284" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_title" value="S2 · 用户调节点亮" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=15.5;fontColor=#17603B;fontStyle=1;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="930" y="255" width="330" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_body" value="亮度/色温输入变化 → 更新输出&lt;br&gt;WW/CW 混光 · 逐条驱动校准&lt;br&gt;保持点亮，不因调节熄灭" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#5B6770;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="930" y="284" width="330" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="priority_title" value="输出优先级（高 → 低）" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13.5;fontColor=#16324F;fontStyle=1;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="1322" y="240" width="286" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="priority_body" value="1  磁吸闭合：强制 OFF&lt;br&gt;2  磁吸断开初始：默认点亮&lt;br&gt;3  用户亮度/色温输入：更新&lt;br&gt;4  无新输入：保持当前输出" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=10.8;fontColor=#5B6770;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="1322" y="269" width="286" height="133" as="geometry" />
+        </mxCell>
+        <mxCell id="l_s0_s1" value="磁吸断开&lt;br&gt;开盖 / 唤醒" style="rounded=1;arcSize=13.16;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=10.5;fontColor=#2F5D8A;fontStyle=1;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="340" y="282" width="110" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="l_s1_s2" value="首次亮度/色温变化&lt;br&gt;保持点亮 → 进入 S2" style="rounded=1;arcSize=13.16;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=10.2;fontColor=#2F5D8A;fontStyle=1;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="790" y="277" width="140" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="l_s1_loop" value="磁吸保持断开、无输入&lt;br&gt;→ 维持默认点亮" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=10.4;fontColor=#2F5D8A;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="480" y="140" width="280" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="l_s2_loop" value="继续调光 / 调色&lt;br&gt;→ 更新输出，保持 S2 点亮" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=10.4;fontColor=#2F5D8A;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="955" y="144" width="320" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="l_close" value="任一 ON 状态检测到磁吸闭合 → 立即熄灭 / 驱动 EN=0 / 回 S0" style="rounded=1;arcSize=17.86;fillColor=#FFFFFF;strokeColor=none;strokeWidth=1;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#B03A2E;fontStyle=1;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="405" y="608" width="550" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="rules_title" value="实现要点 / 设计假设" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#16324F;fontStyle=1;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="88" y="683" width="800" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="rules_body" value="① 灯条输出：4 条灯条均采用 WW/CW 双通道恒流驱动；MCU 将 0–5V 亮度映射为 0–100%，色温档决定 WW:CW 混光比，PWM 或滤波后的模拟方式调光。&lt;br&gt;② 默认参数：每次磁吸断开回到“多云 4000K + 50% 亮度”（示例，可标定）；如要记住用户上次设置，改成 NVM 保存/恢复即可。&lt;br&gt;③ 磁吸处理：霍尔/干簧输出经 RC 去抖（20–50ms）进 GPIO/EXTI；软件关断同时拉低驱动 EN，必要时高边开关做硬件级兜底关断。&lt;br&gt;④ 保护诊断：nFAULT 反馈 MCU；建议具备 LED 开路/短路、欠压/过压、过温保护与看门狗；上电默认先关输出再初始化。&lt;br&gt;⑤ 语义说明：本图把“直到输入色温或亮度变化”理解为结束默认状态、进入用户可调并保持点亮；仅当磁吸重新闭合才熄灭。" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#39495B;fontStyle=0;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="88" y="718" width="1514" height="168" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
